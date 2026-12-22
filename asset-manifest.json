@@ -1,10 +1,10 @@
 {
   "files": {
-    "main.css": "/Ca-Andrea/Recuperatorio/static/css/main.602cbe04.css",
-    "main.js": "/Ca-Andrea/Recuperatorio/static/js/main.39b2517d.js",
-    "index.html": "/Ca-Andrea/Recuperatorio/index.html",
-    "main.602cbe04.css.map": "/Ca-Andrea/Recuperatorio/static/css/main.602cbe04.css.map",
-    "main.39b2517d.js.map": "/Ca-Andrea/Recuperatorio/static/js/main.39b2517d.js.map"
+    "main.css": "/Recuperatorio/static/css/main.602cbe04.css",
+    "main.js": "/Recuperatorio/static/js/main.39b2517d.js",
+    "index.html": "/Recuperatorio/index.html",
+    "main.602cbe04.css.map": "/Recuperatorio/static/css/main.602cbe04.css.map",
+    "main.39b2517d.js.map": "/Recuperatorio/static/js/main.39b2517d.js.map"
   },
   "entrypoints": [
     "static/css/main.602cbe04.css",
